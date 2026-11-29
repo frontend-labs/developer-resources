@@ -40,6 +40,7 @@ Lista de herramientas, utilidades y todo sobre desarrollo Front-End, organizado 
 
 ### **JSON**
 * [JSON Generator][3]
+* [BestJSON][39] — Formatea, valida y compara JSON localmente en el navegador, sin cuenta.
 
 ## **Diseño**
 ### **Extract colors**
@@ -127,3 +128,4 @@ Lista de herramientas, utilidades y todo sobre desarrollo Front-End, organizado 
 [36]: https://moroccojs.org/tutorials/npm-based-front-end-workflow/ "npm-based-front-end-workflow" target="_blank"
 [37]: https://leanpub.com/understandinges6/read "Understanding ECMAScript 6"
 [38]: https://css-tricks.com/why-npm-scripts/ "why-npm-scripts"
+[39]: https://bestjson.com/ "BestJSON"
